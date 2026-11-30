@@ -36,14 +36,20 @@ function myCheckHit(){
        alert('you lose')
       document.getElementById('myImg01').style.left = '20px'
       my1Hit = true
-   }   
-   
+   }   {
+       alert('go back a pseudo-level')
+      document.getElementById('myImg01').style.left = '20px'
+      location = 'template.html'
+   }
    if ( myHitOther('myImg01','myImg03') && my2Hit != false ){
        alert('you lose')
       document.getElementById('myImg01').style.left = '20px'
       my2Hit = true
-   }   
-   
+   }   {
+       alert('go back a pseudo-level')
+      document.getElementById('myImg01').style.left = '20px'
+      location = 'template.html'
+   }
 
 
    // YOU WIN and go to next level!
@@ -53,18 +59,6 @@ function myCheckHit(){
       document.getElementById('myImg01').style.left = '20px'
       location = 'wasdscore.html'
    }
-
-   if ( myHitOther('myImg01','myImg02') && my1Hit = true){
-       alert('go back a pseudo-level')
-      document.getElementById('myImg01').style.left = '20px'
-      location = 'template.html'
-   }
-
-   if ( myHitOther('myImg01','myImg03') && my2Hit = true){
-       alert('go back a pseudo-level')
-      document.getElementById('myImg01').style.left = '20px'
-      location = 'template.html'
-}
    // more if statements here
 
 }
