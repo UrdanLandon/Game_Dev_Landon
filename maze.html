@@ -35,11 +35,13 @@ function myCheckHit(){
    if ( myHitOther('myImg01','myImg02')){
        alert('you lose')
       document.getElementById('myImg01').style.left = '20px'
+      document.getElementById('myImg01').style.top = parseInt(document.getElementById('myImg01').style.left) + 100 + 'px'
    }  
    
    if ( myHitOther('myImg01','myImg03')){
        alert('you lose')
       document.getElementById('myImg01').style.left = '20px'
+      document.getElementById('myImg01').style.top = parseInt(document.getElementById('myImg01').style.left) + 100 + 'px'
    }   
    // YOU WIN and go to next level!
 
@@ -52,12 +54,13 @@ function myCheckHit(){
 if ( myHitOther('myImg01','myImg05')){
        alert('you lose')
       document.getElementById('myImg01').style.left = '20px'
-      document.getElementById('myImg01').style.top = parseInt(document.getElementById('myImg01').style.left) + 60 + 'px'
+      document.getElementById('myImg01').style.top = parseInt(document.getElementById('myImg01').style.left) + 100 + 'px'
    }  
 
    if ( myHitOther('myImg01','myImg06')){
        alert('you lose')
       document.getElementById('myImg01').style.left = '20px'
+      document.getElementById('myImg01').style.top = parseInt(document.getElementById('myImg01').style.left) + 100 + 'px'
    }  
 }
 
