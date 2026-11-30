@@ -8,7 +8,8 @@
    // global variables here
    let myGlobalX = 0
    let myClock
-
+   let my1Hit = false
+   let my2Hit = false
 
    // global functions here
 function myHitOther(my1,my2){
@@ -51,6 +52,17 @@ function myCheckHit(){
       location = 'https://www.google.ca'
    }
 
+   if ( myHitOther('myImg01','myImg02') && my1Hit != false){
+       alert('go back a pseudo-level')
+      document.getElementById('myImg01').style.left = '20px'
+      location = 'template.html
+   }
+
+   if ( myHitOther('myImg01','myImg03') && my2Hit != false){
+       alert('go back a pseudo-level')
+      document.getElementById('myImg01').style.left = '20px'
+      location = 'template.html
+}
    // more if statements here
 
 }
