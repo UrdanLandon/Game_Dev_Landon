@@ -32,26 +32,15 @@ function myHitOther(my1,my2){
 
 function myCheckHit(){
 
-   if ( myHitOther('myImg01','myImg02') && my1Hit != false ){
+   if ( myHitOther('myImg01','myImg02')){
        alert('you lose')
       document.getElementById('myImg01').style.left = '20px'
-      my1Hit = true
-   }   {
-       alert('go back a pseudo-level')
-      document.getElementById('myImg01').style.left = '20px'
-      location = 'template.html'
-   }
-   if ( myHitOther('myImg01','myImg03') && my2Hit != false ){
+   }  
+   
+   if ( myHitOther('myImg01','myImg03')){
        alert('you lose')
       document.getElementById('myImg01').style.left = '20px'
-      my2Hit = true
-   }   {
-       alert('go back a pseudo-level')
-      document.getElementById('myImg01').style.left = '20px'
-      location = 'template.html'
-   }
-
-
+   }   
    // YOU WIN and go to next level!
 
    if ( myHitOther('myImg01','myImg04') ){
@@ -60,7 +49,15 @@ function myCheckHit(){
       location = 'wasdscore.html'
    }
    // more if statements here
+if ( myHitOther('myImg01','myImg05')){
+       alert('you lose')
+      document.getElementById('myImg01').style.left = '20px'
+   }  
 
+   if ( myHitOther('myImg01','myImg06')){
+       alert('you lose')
+      document.getElementById('myImg01').style.left = '20px'
+   }  
 }
 
 
@@ -98,5 +95,5 @@ function myCheckHit(){
 <img id="myImg02" src="Concrete.jpg"  style="position:absolute; width:10px; height:200px; left:350px; top:90px;">
 <img id="myImg03" src="Concrete.jpg"  style="position:absolute; width:200px; height:10px; left:500px; top:400px;">
 <img id="myImg04" src="Inferno portal.png"  style="position:absolute; width:100px; height:80px; left:800px; top:400px;">
-
-
+<img id="myImg05" src="Concrete.jpg"  style="position:absolute; width:10px; height:200px; left:350px; top:290px;">
+<img id="myImg06" src="Concrete.jpg"  style="position:absolute; width:200px; height:10px; left:30px; top:590px;">
