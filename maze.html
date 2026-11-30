@@ -32,14 +32,16 @@ function myHitOther(my1,my2){
 
 function myCheckHit(){
 
-   if ( myHitOther('myImg01','myImg02') ){
+   if ( myHitOther('myImg01','myImg02') && my1Hit != false ){
        alert('you lose')
       document.getElementById('myImg01').style.left = '20px'
+      my1Hit = true
    }   
    
-   if ( myHitOther('myImg01','myImg03') ){
+   if ( myHitOther('myImg01','myImg03') && my2Hit != false ){
        alert('you lose')
       document.getElementById('myImg01').style.left = '20px'
+      my2Hit = true
    }   
    
 
@@ -52,13 +54,13 @@ function myCheckHit(){
       location = 'wasdscore.html'
    }
 
-   if ( myHitOther('myImg01','myImg02') && my1Hit != false){
+   if ( myHitOther('myImg01','myImg02') && my1Hit = true){
        alert('go back a pseudo-level')
       document.getElementById('myImg01').style.left = '20px'
       location = 'template.html
    }
 
-   if ( myHitOther('myImg01','myImg03') && my2Hit != false){
+   if ( myHitOther('myImg01','myImg03') && my2Hit = true){
        alert('go back a pseudo-level')
       document.getElementById('myImg01').style.left = '20px'
       location = 'template.html
