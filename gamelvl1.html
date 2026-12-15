@@ -92,10 +92,17 @@ function myCheckHit(){
    }   
   // you LOSE refresh the page
    if (myScore <= 0){
-    document.all.myText01.value = 'You Lose scrore at zero!'  
+    document.all.myText01.value = 'You Lose score at zero!'  
     alert('Sorry you lose')
     location.reload()
    }
+
+   if ( myHitOther('myImg01','myImg13')){
+    document.all.myText01.value = 'You cant go there yet!'  
+    alert('Sorry you lose')
+    location.reload()
+   }
+
 
    // YOU WIN and go to next level!
 
@@ -103,7 +110,7 @@ function myCheckHit(){
       document.all.myText01.value = 'You hit myImg04 and you win the game!'  
        alert('You Win, now go to the next level')
       document.getElementById('myImg01').style.left = '50px'
-      location = 'maze.html'
+      location = 'gamelvl2.html'
    }
 
    // more if statements here
@@ -173,7 +180,9 @@ function myCheckHit(){
 <img id="myImg06" src="Concrete.jpg"  style="position:absolute; width:90px; height:180px; left:350px; top:620px;">
 <img id="myImg07" src="Concrete.jpg"  style="position:absolute; width:600px; height:125px; left:600px; top:490px;">
 <img id="myImg08" src="Concrete.jpg"  style="position:absolute; width:60px; height:100px; left:600px; top:280px;">
-<img id="myImg09" src="Concrete.jpg"  style="position:absolute; width:60px; height:100px; left:820px; top:430px;">
-<img id="myImg10" src="Concrete.jpg"  style="position:absolute; width:60px; height:100px; left:990px; top:280px;">
+<img id="myImg09" src="Concrete.jpg"  style="position:absolute; width:60px; height:100px; left:820px; top:390px;">
+<img id="myImg10" src="Concrete.jpg"  style="position:absolute; width:60px; height:100px; left:1020px; top:280px;">
 <img id="myImg11" src="Concrete.jpg"  style="position:absolute; width:60px; height:100px; left:600px; top:280px;">
 <img id="myImg12" src="Concrete.jpg"  style="position:absolute; width:60px; height:185px; left:600px; top:615px;">
+<img id="myImg13" src="Inferno.jpg"  style="position:absolute; width:100px; height:605px; left:1900px; top:615px;">
+<img id="myImg14" src="Concrete.jpg"  style="position:absolute; width:60px; height:185px; left:600px; top:615px;">
