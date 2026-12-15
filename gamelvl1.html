@@ -5,6 +5,7 @@
    let myGlobalX = 0
    let myClock
    let myScore = 10
+   let myKeyUnlock = false
 
 
    // global functions here
@@ -30,7 +31,8 @@ function myCheckHit(){
    document.all.myText01.value = myScore  // show the present score
 
    if ( myHitOther('myImg01','myImg02') ){
-      document.getElementById('myImg01').style.left = '20px'
+      document.getElementById('myImg01').style.left = '50px'
+      document.getElementById('myImg01').style.top = '510px'
       document.all.myText01.value = 'You hit myImg02'  
       myScore -= 1
    }   
@@ -38,6 +40,7 @@ function myCheckHit(){
    if ( myHitOther('myImg01','myImg03') ){
        //alert('you lose')
       document.getElementById('myImg01').style.left = '50px'
+      document.getElementById('myImg01').style.top = '510px'
       document.all.myText01.value = 'You hit myImg03'  
       myScore -= 1
    }   
@@ -45,51 +48,75 @@ function myCheckHit(){
    if ( myHitOther('myImg01','myImg04') ){
        //alert('you lose')
       document.getElementById('myImg01').style.left = '50px'
-      document.all.myText01.value = 'You hit myImg03'  
+      document.getElementById('myImg01').style.top = '510px'
+      document.all.myText01.value = 'You hit myImg04'  
       myScore -= 1
    }   
    
    if ( myHitOther('myImg01','myImg05') ){
        //alert('you lose')
       document.getElementById('myImg01').style.left = '50px'
-      document.all.myText01.value = 'You hit myImg03'  
+      document.getElementById('myImg01').style.top = '510px'
+      document.all.myText01.value = 'You hit myImg05'  
       myScore -= 1
    }
 
    if ( myHitOther('myImg01','myImg06') ){
        //alert('you lose')
       document.getElementById('myImg01').style.left = '50px'
-      document.all.myText01.value = 'You hit myImg03'  
+      document.getElementById('myImg01').style.top = '510px'
+      document.all.myText01.value = 'You hit myImg06'  
       myScore -= 1
    }   
 
    if ( myHitOther('myImg01','myImg07') ){
        //alert('you lose')
       document.getElementById('myImg01').style.left = '50px'
-      document.all.myText01.value = 'You hit myImg03'  
+      document.getElementById('myImg01').style.top = '510px'
+      document.all.myText01.value = 'You hit myImg07'  
       myScore -= 1
    }   
 
     if ( myHitOther('myImg01','myImg08') ){
        //alert('you lose')
       document.getElementById('myImg01').style.left = '50px'
-      document.all.myText01.value = 'You hit myImg03'  
+      document.getElementById('myImg01').style.top = '510px'
+      document.all.myText01.value = 'You hit myImg08'  
       myScore -= 1
    }   
 
     if ( myHitOther('myImg01','myImg09') ){
        //alert('you lose')
       document.getElementById('myImg01').style.left = '50px'
-      document.all.myText01.value = 'You hit myImg03'  
+      document.getElementById('myImg01').style.top = '510px'
+      document.all.myText01.value = 'You hit myImg09'  
       myScore -= 1
    }   
 
     if ( myHitOther('myImg01','myImg10') ){
        //alert('you lose')
       document.getElementById('myImg01').style.left = '50px'
-      document.all.myText01.value = 'You hit myImg03'  
+      document.getElementById('myImg01').style.top = '510px'
+      document.all.myText01.value = 'You hit myImg10'  
       myScore -= 1
    }   
+
+       if ( myHitOther('myImg01','myImg11') ){
+       //alert('you lose')
+      document.getElementById('myImg01').style.left = '50px'
+      document.getElementById('myImg01').style.top = '510px'
+      document.all.myText01.value = 'You hit myImg11'  
+      myScore -= 1
+   }   
+
+       if ( myHitOther('myImg01','myImg12') ){
+       //alert('you lose')
+      document.getElementById('myImg01').style.left = '50px'
+      document.getElementById('myImg01').style.top = '510px'
+      document.all.myText01.value = 'You hit myImg12'  
+      myScore -= 1
+   }   
+   
   // you LOSE refresh the page
    if (myScore <= 0){
     document.all.myText01.value = 'You Lose score at zero!'  
@@ -97,9 +124,9 @@ function myCheckHit(){
     location.reload()
    }
 
-   if ( myHitOther('myImg01','myImg13')){
+   if ( myHitOther('myImg01','myImg13') && myKeyUnlock = false){
     document.all.myText01.value = 'You cant go there yet!'  
-    alert('Sorry you lose')
+    alert('You cant go there yet! Sorry you lose')
     location.reload()
    }
 
@@ -169,7 +196,7 @@ function myCheckHit(){
 }">
 
 
-<input id="myPass01" type=text value="" size=25 placeholder="Solve this question! What is 1 + 1?" style="position:absolute; left:860px; top:650px;" onchange="
+<input id="myPass01" type=text value="" size=25 placeholder="Solve this question! What is 1 + 1?" style="position:absolute; left:910px; top:650px;" onchange="
    if (getElementById('myPass01').innerhtml = 2) {getElementById('myImg12').style.left=350}">
 
 
@@ -184,6 +211,6 @@ function myCheckHit(){
 <img id="myImg09" src="Concrete.jpg"  style="position:absolute; width:60px; height:100px; left:820px; top:390px;">
 <img id="myImg10" src="Concrete.jpg"  style="position:absolute; width:60px; height:100px; left:1020px; top:280px;">
 <img id="myImg11" src="Concrete.jpg"  style="position:absolute; width:60px; height:100px; left:600px; top:280px;">
-<img id="myImg12" src="Concrete.jpg"  style="position:absolute; width:60px; height:185px; left:800px; top:615px;">
+<img id="myImg12" src="Concrete.jpg"  style="position:absolute; width:60px; height:185px; left:850px; top:615px;">
 <img id="myImg13" src="Inferno.jpg"  style="position:absolute; width:100px; height:520px; left:1800px; top:280px;">
-<img id="myImg14" src="Concrete.jpg"  style="position:absolute; width:60px; height:185px; left:600px; top:615px;">
+<img id="myImg14" src="box.jpg"  style="position:absolute; width:60px; height:60px; left:710px; top:665px;">
