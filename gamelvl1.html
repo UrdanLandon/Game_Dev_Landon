@@ -5,7 +5,7 @@
    let myGlobalX = 0
    let myClock
    let myScore = 10
-   let myKeyUnlock = false
+   let myUnlock = false
 
 
    // global functions here
@@ -110,7 +110,7 @@ function myCheckHit(){
     if ( myHitOther('myImg01,myImg14')  ){
        document.getElementById('myImg14').style.left = '420px'
        document.getElementById('myImg14').style.top = '65px'
-       myKeyUnlock = true
+      myUnlock == true
      }
    
   // you LOSE refresh the page
@@ -120,13 +120,13 @@ function myCheckHit(){
     location.reload()
    }
 
-   if ( myHitOther('myImg01','myImg13') && myKeyUnlock = false){
+   if ( myHitOther('myImg01','myImg13'); myKeyUnlock = false){
     document.all.myText01.value = 'You cant go there yet!'  
     alert('You cant go there yet! Sorry you lose')
     location.reload()
    }
 
-   if (myKeyUnlock = true){
+   if (myUnlock = true){
     document.all.myText01.value = 'You have unlocked the barrier!'  
     document.getElementById('myImg13').style.height = '10px'
    }
