@@ -155,6 +155,7 @@ function myCheckHit(){
 
    if (event.key == 'd') {  // d = go right
      document.getElementById('myImg01').style.left = parseInt(document.getElementById('myImg01').style.left) + 20 + 'px'
+      document.getElementById('myImg15').style.left = document.getElementById('myImg01').style.left + '15px'
    }   
 
    if (event.key == 'a') {  // a = go left
@@ -163,9 +164,11 @@ function myCheckHit(){
 
    if (event.key == 's') {   // s = go down
       document.getElementById('myImg01').style.top = parseInt(document.getElementById('myImg01').style.top) + 20 + 'px'
+      document.getElementById('myImg15').style.top = document.getElementById('myImg01').style.top - '90px'
    }  
     if (event.key == 'w') {   // w = go up
       document.getElementById('myImg01').style.top = parseInt(document.getElementById('myImg01').style.top) + -20 + 'px'
+      document.getElementById('myImg15').style.top = document.getElementById('myImg01').style.top - '90px'
    }  
 
    // put more here
@@ -199,7 +202,7 @@ function myCheckHit(){
    if (getElementById('myPass01').innerhtml = 2) {getElementById('myImg12').style.left=350}">
 
 
-<img id="myImg01" src="Angrier.jpg"  style="position:absolute; width:100px; height:80px; left: 50px; top:510px;">
+<img id="myImg01" src="Angrier.jpg"  style="position:absolute; width:100px; height:80px; left:50px; top:510px;">
 <img id="myImg02" src="Concrete.jpg"  style="position:absolute; width:2000px; height:80px; left:0px; top:200px;">
 <img id="myImg03" src="Concrete.jpg"  style="position:absolute; width:2000px; height:80px; left:0px; top:800px;">
 <img id="myImg04" src="Inferno portal.png"  style="position:absolute; width:100px; height:520px; left:1900px; top:280px;">
@@ -213,5 +216,5 @@ function myCheckHit(){
 <img id="myImg12" src="Concrete.jpg"  style="position:absolute; width:60px; height:185px; left:850px; top:615px;">
 <img id="myImg13" src="Inferno.jpg"  style="position:absolute; width:100px; height:520px; left:1800px; top:280px;">
 <img id="myImg14" src="box.png"  style="position:absolute; width:60px; height:60px; left:710px; top:665px;">
-<img id="myImg15" src="Odin spotting (real!!!!!!!!!!!).png"  style="position:absolute; width:50px; height:80px; top:document.getElementById('myImg01').style.top + '10px';">
+<img id="myImg15" src="Odin spotting (real!!!!!!!!!!!).png"  style="position:absolute; width:50px; height:80px; left:115px; top:420px;">
 
